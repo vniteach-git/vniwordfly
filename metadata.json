@@ -1,0 +1,6 @@
+{
+  "name": "VniWordFly",
+  "description": "A chaotic flying words game where players click words in the correct order to form English sentences, featuring neon effects, dynamic audio, and a local leaderboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
